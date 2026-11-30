@@ -41,6 +41,10 @@ input:focus,textarea:focus{outline:2px solid #63664D;outline-offset:1px}
  .wrap{padding:0 22px}
  .nav-links{gap:14px !important;flex-wrap:wrap}
 }
+ .footer-verse{position:relative;cursor:help;text-decoration:underline dotted rgba(244,240,232,.55);text-underline-offset:3px}
+ .footer-verse::after{content:attr(data-tooltip);position:absolute;right:0;bottom:calc(100% + 12px);z-index:10;width:min(320px,calc(100vw - 48px));padding:12px 14px;border:1px solid rgba(244,240,232,.18);border-radius:12px;background:#2B2D22;color:#F4F0E8;font-size:14px;font-weight:400;line-height:1.5;text-align:left;white-space:normal;box-shadow:0 8px 24px rgba(0,0,0,.2);opacity:0;visibility:hidden;transform:translateY(4px);transition:opacity .15s,transform .15s,visibility .15s;pointer-events:none}
+ .footer-verse:hover::after,.footer-verse:focus::after{opacity:1;visibility:visible;transform:translateY(0)}
+ .footer-verse:focus-visible{outline:2px solid #F4F0E8;outline-offset:4px;border-radius:2px}
 </style>
 </head>
 <body>
@@ -134,7 +138,7 @@ input:focus,textarea:focus{outline:2px solid #63664D;outline-offset:1px}
 <div style="display:flex;flex-direction:column;gap:12px"><p style="margin:0;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,240,232,.55)">Explore</p><a href="index.html" style="color:rgba(244,240,232,.8);text-decoration:none;font-size:15px">Home</a><a href="about.html" style="color:rgba(244,240,232,.8);text-decoration:none;font-size:15px">About</a><a href="services.html" style="color:rgba(244,240,232,.8);text-decoration:none;font-size:15px">Services</a><a href="companies.html" style="color:rgba(244,240,232,.8);text-decoration:none;font-size:15px">Companies using SALT</a><a href="contact.html" style="color:rgba(244,240,232,.8);text-decoration:none;font-size:15px">Let&#39;s talk</a></div>
 <div style="display:flex;flex-direction:column;gap:12px"><p style="margin:0;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(244,240,232,.55)">Say hello</p><a href="mailto:hellosalt.za@gmail.com" style="color:#F4F0E8;text-decoration:none;font-size:15px">hellosalt.za@gmail.com</a><a href="tel:+27790887800" style="color:#F4F0E8;text-decoration:none;font-size:15px">079 088 7800</a></div>
 </div>
-<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid rgba(244,240,232,.14);font-size:13px;color:rgba(244,240,232,.55)"><span>© 2026 SALT Studio</span><span>Rooted in Matthew 5:13</span></div>
+<div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:1px solid rgba(244,240,232,.14);font-size:13px;color:rgba(244,240,232,.55)"><span>© 2026 SALT Studio</span><span class="footer-verse" tabindex="0" aria-label="Matthew 5:13, King James Version: Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men." data-tooltip="Matthew 5:13 (KJV): Ye are the salt of the earth: but if the salt have lost his savour, wherewith shall it be salted? it is thenceforth good for nothing, but to be cast out, and to be trodden under foot of men.">Rooted in Matthew 5:13</span></div>
 </div></footer>
 </div>
 
